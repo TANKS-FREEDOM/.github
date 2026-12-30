@@ -12,8 +12,17 @@ Pick your tank, choose the map and set the difficulty. In a full offline battle,
 
 [![Gameplay from the development build](https://tanksfreedom.com/assets/battle.webp)](https://www.youtube.com/watch?v=C6LVinf68Js)
 
+## Watch the launcher in 11 seconds
+
+[![Play the silent launcher demo. The counters show sample data.](https://tanksfreedom.com/assets/launcher.webp)](https://tanksfreedom.com/assets/launcher.mp4)
+
+[▶ Play the 11-second demo](https://tanksfreedom.com/assets/launcher.mp4) · **SAMPLE DATA** · Early interface, no sound.
+
+You can play offline. The launcher connects to refresh the download and player counters.
+
 The [launcher](https://tanksfreedom.com/en/launcher/) is in testing. We’ll announce the public release on [Discord](https://discord.gg/tanksfreedom) and [tanksfreedom.com](https://tanksfreedom.com/).
 
 [YouTube](https://www.youtube.com/@TanksFreedom) · [Telegram](https://t.me/tankfreedom) · [Support](mailto:support@tanksfreedom.com) · [Partnerships](mailto:business@tanksfreedom.com)
 
 *ERWIN OFFLINE GAMES is independent of Wargaming. Wargaming retains all rights to its trademarks and copyrighted material. This is an unofficial fan project without Wargaming’s endorsement or support.*
+
